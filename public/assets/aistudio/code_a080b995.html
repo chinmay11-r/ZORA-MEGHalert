@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storm Alert &amp; Warning — MeghAlert</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9B4500',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCA',
+        'on-warning-container': '#532200',
+        'light-primary': '#903F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B45309',
+        'light-on-primary-container': '#FFF1EB',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#005998',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0072C0',
+        'light-on-tertiary-container': '#EEF3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FADDCE',
+        'light-on-surface-variant': '#564338',
+        'light-outline': '#897267',
+        'light-outline-variant': '#DDC1B3',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB68E',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB68E',
+        'dark-on-primary': '#532200',
+        'dark-primary-container': '#B45309',
+        'dark-on-primary-container': '#FFF1EB',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#007068',
+        'dark-on-secondary-container': '#9AF0E5',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0072C0',
+        'dark-on-tertiary-container': '#EEF3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#564338',
+        'dark-on-surface-variant': '#DDC1B3',
+        'dark-outline': '#A48C7F',
+        'dark-outline-variant': '#564338',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#9B4500',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Public Sans"', 'sans-serif'],
+        'headline': ['"Public Sans"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Public+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-md mx-auto bg-light-surface pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- App Header (Shell Parity) -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">thunderstorm</span>
+        </div>
+        <div>
+          <p class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">MeghAlert</p>
+          <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">North Karnataka</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: badge-error -->
+        <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs bg-light-error-container text-light-on-error-container px-gutter-sm py-gutter-xs rounded-full">
+          <span class="material-symbols-outlined text-label-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">High Risk</span>
+        </span>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Refresh alerts" class="inline-flex items-center justify-center w-9 h-9 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">refresh</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Critical Storm Warning Hero -->
+      <!-- COMPONENT: alert-error -->
+      <section role="alert" data-component-id="alert-error" data-component-type="alert" data-component-variant="error" class="bg-light-error-container text-light-on-error-container border border-light-error rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-lg shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+          <div>
+            <p class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Active Lightning Warning</p>
+            <h1 class="font-headline text-display-lg-mobile mt-gutter-xs text-balance" data-design-text-token="display-lg-mobile">Seek Shelter Now</h1>
+          </div>
+        </div>
+        <p class="font-body text-body-lg text-pretty" data-design-text-token="body-lg">
+          Pre-monsoon thunderstorm detected 14 km northwest of Vijayapura. Leave open fields immediately.
+        </p>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-error">
+          <div>
+            <p class="font-label text-label-sm" data-design-text-token="label-sm">Estimated Arrival</p>
+            <p class="font-mono text-mono-lg tabular-nums" data-design-text-token="mono-lg">25–35 min</p>
+          </div>
+          <div>
+            <p class="font-label text-label-sm" data-design-text-token="label-sm">Local Buzzer</p>
+            <p id="siren-status" class="font-mono text-mono-lg tabular-nums" data-design-text-token="mono-lg">ACTIVE</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-destructive -->
+          <button id="ack-btn" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-sm bg-light-error text-light-on-error px-gutter-lg py-gutter-md rounded hover:opacity-90 transition-opacity duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Acknowledge Alert</span>
+          </button>
+          <a href="../safety-tips/SafetyTips.html" class="inline-flex items-center justify-center bg-light-surface-container-lowest text-light-on-surface border border-light-error px-gutter-md py-gutter-md rounded font-label text-label-lg" data-design-text-token="label-lg">
+            Safety Steps
+          </a>
+        </div>
+      </section>
+
+      <!-- Nowcast Timeline (0-2 Hours) -->
+      <!-- COMPONENT: card-outlined -->
+      <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">AIML Nowcast Timeline</h2>
+          <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Radar + Pressure</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between p-gutter-sm rounded bg-light-error-container text-light-on-error-container">
+            <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">Now (16:25)</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Lightning 14 km NW · Buzzer On</span>
+            <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">88%</span>
+          </div>
+          <div class="flex items-center justify-between p-gutter-sm rounded bg-warning-container text-on-warning-container">
+            <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">+30 min</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Squall &amp; overhead lightning</span>
+            <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">92%</span>
+          </div>
+          <div class="flex items-center justify-between p-gutter-sm rounded bg-light-surface-container-low text-light-on-surface">
+            <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">+90 min</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Cell moving SE · Pressure steady</span>
+            <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">34%</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- District Risk Breakdown -->
+      <!-- COMPONENT: card-outlined -->
+      <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Affected Taluks</h2>
+        <div class="divide-y divide-light-outline-variant">
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Vijayapura Open Fields</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Station 01 · 1004.2 hPa</p>
+            </div>
+            <span class="bg-light-error-container text-light-on-error-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">High Risk</span>
+          </div>
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bagalkote North</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Station 02 · 1006.8 hPa</p>
+            </div>
+            <span class="bg-warning-container text-on-warning-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">Watch</span>
+          </div>
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kalaburagi East</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Station 03 · 1009.1 hPa</p>
+            </div>
+            <span class="bg-success-container text-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">Clear</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Recent Alert History -->
+      <!-- COMPONENT: card-outlined -->
+      <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Alert History</h2>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Last 48 hrs</span>
+        </header>
+        <div class="divide-y divide-light-outline-variant">
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Vijayapura · 14 km NW</p>
+              <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Today, 16:24 · Buzzer Armed</p>
+            </div>
+            <span class="bg-light-error-container text-light-on-error-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">Active</span>
+          </div>
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bagalkote · Pressure Drop</p>
+              <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Yesterday, 17:10 · Watch</p>
+            </div>
+            <span class="bg-success-container text-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">Resolved</span>
+          </div>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Persistent Mobile Bottom Navigation (Shell Parity) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-lg py-gutter-sm grid grid-cols-3 gap-gutter-sm z-30">
+      <a href="../live-dashboard/LiveDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">sensors</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Live</span>
+      </a>
+      <a href="../storm-alert/StormAlert.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">warning</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Alerts</span>
+      </a>
+      <a href="../safety-tips/SafetyTips.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shield</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Safety</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var ackBtn = document.getElementById('ack-btn');
+      var sirenStatus = document.getElementById('siren-status');
+      if (ackBtn) {
+        ackBtn.addEventListener('click', function () {
+          sirenStatus.textContent = 'MUTED';
+          ackBtn.querySelector('span').textContent = 'Alert Acknowledged';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

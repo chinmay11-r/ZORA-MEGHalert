@@ -1,0 +1,6 @@
+{
+  "name": "MeghAlert",
+  "description": "Storm alert, lightning nowcast, and live barometric monitoring for North Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

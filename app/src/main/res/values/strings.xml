@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">MeghAlert</string>
+    <string name="region_subtitle">North Karnataka</string>
+
+    <!-- Header & Navigation -->
+    <string name="badge_high_risk">High Risk</string>
+    <string name="badge_watch">Watch</string>
+    <string name="badge_clear">Clear</string>
+    <string name="badge_active">Active</string>
+    <string name="badge_resolved">Resolved</string>
+    <string name="cd_refresh_alerts">Refresh alerts</string>
+    <string name="cd_brand_icon">MeghAlert storm logo</string>
+    <string name="cd_lightning_warning">Lightning warning icon</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_safety">Safety</string>
+
+    <!-- Storm Alert Hero -->
+    <string name="alert_eyebrow">ACTIVE LIGHTNING WARNING</string>
+    <string name="alert_headline">Seek Shelter Now</string>
+    <string name="alert_body">Pre-monsoon thunderstorm detected 14 km northwest of Vijayapura. Leave open fields immediately.</string>
+    <string name="alert_estimated_arrival">Estimated Arrival</string>
+    <string name="alert_eta_value">25–35 min</string>
+    <string name="alert_local_buzzer">Local Buzzer</string>
+    <string name="buzzer_active">ACTIVE</string>
+    <string name="buzzer_muted">MUTED</string>
+    <string name="btn_acknowledge_alert">Acknowledge Alert</string>
+    <string name="btn_alert_acknowledged">Alert Acknowledged</string>
+    <string name="btn_safety_steps">Safety Steps</string>
+
+    <!-- Nowcast Timeline -->
+    <string name="section_nowcast_timeline">AIML Nowcast Timeline</string>
+    <string name="label_radar_pressure">Radar + Pressure</string>
+    <string name="nowcast_now_time">Now (16:25)</string>
+    <string name="nowcast_now_desc_on">Lightning 14 km NW · Buzzer On</string>
+    <string name="nowcast_now_desc_muted">Lightning 14 km NW · Buzzer Muted</string>
+    <string name="nowcast_30_time">+30 min</string>
+    <string name="nowcast_30_desc">Squall &amp; overhead lightning</string>
+    <string name="nowcast_90_time">+90 min</string>
+    <string name="nowcast_90_desc">Cell moving SE · Pressure steady</string>
+
+    <!-- Affected Taluks -->
+    <string name="section_affected_taluks">Affected Taluks</string>
+    <string name="taluk_vijayapura">Vijayapura Open Fields</string>
+    <string name="taluk_bagalkote">Bagalkote North</string>
+    <string name="taluk_kalaburagi">Kalaburagi East</string>
+
+    <!-- Alert History -->
+    <string name="section_alert_history">Alert History</string>
+    <string name="label_last_48_hrs">Last 48 hrs</string>
+    <string name="history_vijayapura_title">Vijayapura · 14 km NW</string>
+    <string name="history_vijayapura_meta_armed">Today, 16:24 · Buzzer Armed</string>
+    <string name="history_vijayapura_meta_muted">Today, 16:24 · Buzzer Muted</string>
+    <string name="history_bagalkote_title">Bagalkote · Pressure Drop</string>
+    <string name="history_bagalkote_meta">Yesterday, 17:10 · Watch</string>
+
+    <!-- Live Monitoring Dashboard -->
+    <string name="live_btn_sound_buzzer">Sound Buzzer</string>
+    <string name="live_btn_mute_buzzer">Mute Buzzer</string>
+    <string name="live_sensor_temp">Temperature</string>
+    <string name="live_sensor_temp_sub">Live Weather Feed</string>
+    <string name="live_sensor_humidity">Humidity</string>
+    <string name="live_sensor_pressure">Air Pressure</string>
+
+    <string name="map_title">Interactive Weather &amp; Lightning Map</string>
+    <string name="map_subtitle">Tap any station pin to inspect local threat, or scrub the nowcast timeline</string>
+    <string name="map_layer_lightning">Lightning</string>
+    <string name="map_layer_storm">Storm Cell</string>
+    <string name="map_layer_wind">Wind</string>
+    <string name="map_step_now">Now</string>
+    <string name="map_step_30m">+30m</string>
+    <string name="map_step_60m">+60m</string>
+    <string name="map_nowcast_live">Nowcast: Live (%1$s IST)</string>
+    <string name="map_nowcast_30m">Nowcast: +30 min (16:55 IST)</string>
+    <string name="map_nowcast_60m">Nowcast: +60 min (17:25 IST)</string>
+    <string name="map_inspector_strike">Nearest Strike</string>
+    <string name="map_inspector_wind">Wind Vector</string>
+    <string name="map_inspector_eta">Storm Arrival</string>
+
+    <string name="risk_section_title">Location Threat &amp; Risk Levels</string>
+    <string name="risk_section_subtitle">Live storm risk across particular North Karnataka agricultural zones</string>
+    <string name="filter_all">All</string>
+
+    <string name="live_section_trend">6-Hour Pressure Trend</string>
+    <string name="live_threshold_note">Storm threshold: 1005 hPa</string>
+    <string name="trend_6h_ago">6h ago</string>
+    <string name="trend_3h_ago">3h ago</string>
+    <string name="trend_now">Now</string>
+
+    <string name="live_safety_title">Farmer Safety Steps</string>
+    <string name="lang_en">EN</string>
+    <string name="lang_kn">ಕನ್ನಡ</string>
+    <string name="live_safety_en_1">Move immediately inside a closed concrete house or vehicle.</string>
+    <string name="live_safety_en_2">Step away from tractors, irrigation pipes, and metal tools.</string>
+    <string name="live_safety_en_3">Never shelter under isolated trees or near open water.</string>
+    <string name="live_safety_kn_1">ತಕ್ಷಣ ಮುಚ್ಚಿದ ಕಾಂಕ್ರೀಟ್ ಕಟ್ಟಡದ ಒಳಗೆ ಸುರಕ್ಷಿತವಾಗಿ ತೆರಳಿ.</string>
+    <string name="live_safety_kn_2">ಲೋಹದ ಕೃಷಿ ಉಪಕರಣಗಳು ಮತ್ತು ಟ್ರ್ಯಾಕ್ಟರ್‌ಗಳಿಂದ ದೂರವಿರಿ.</string>
+    <string name="live_safety_kn_3">ಒಂಟಿ ಮರಗಳ ಕೆಳಗೆ ಅಥವಾ ನೀರಿನ ಬಳಿ ನಿಲ್ಲಬೇಡಿ.</string>
+
+    <string name="live_history_subtitle">Recent lightning warnings, pressure-drop triggers, and field buzzer dispatches</string>
+    <string name="live_header_subtitle">North Karnataka Weather &amp; Alert Station</string>
+    <string name="jump_status">Status</string>
+    <string name="jump_map">Map</string>
+    <string name="jump_places">Places</string>
+    <string name="jump_history">History</string>
+    <string name="btn_open_safety_guide">Full Safety Guide</string>
+    <string name="btn_open_storm_alert">View Active Alert</string>
+    <string name="owm_status_live">OpenWeatherMap Live · Synced %1$s</string>
+    <string name="owm_status_syncing">Syncing live OpenWeatherMap telemetry…</string>
+    <string name="owm_status_missing_key">Add OPENWEATHER_API_KEY in AI Studio Secrets for live OpenWeatherMap readings.</string>
+    <string name="owm_btn_retry">Retry</string>
+    <string name="owm_sensor_feed_live">OpenWeatherMap Live</string>
+
+    <!-- Safety Screen (Farmer Safety Tips) -->
+    <string name="badge_offline_ready">Offline Ready</string>
+    <string name="safety_headline">Open-Field Lightning Safety</string>
+    <string name="safety_subtitle">Follow these immediate steps when the local buzzer sounds or thunder is heard.</string>
+    <string name="safety_step_1_title">Move to a concrete building</string>
+    <string name="safety_step_1_body">Leave open farmland immediately. A closed pucca house or metal-roofed vehicle with windows shut is safest.</string>
+    <string name="safety_step_2_title">Drop metal farm tools</string>
+    <string name="safety_step_2_body">Step away from tractors, irrigation pipes, bicycles, and metal hoes or sickles.</string>
+    <string name="safety_step_3_title">Never stand under lone trees</string>
+    <string name="safety_step_3_body">Isolated trees, electric poles, and open ponds attract lightning. Crouch low with feet together if no shelter is near.</string>
+    <string name="safety_rule_title">The 30-30 Safety Rule</string>
+    <string name="safety_rule_body">If thunder follows lightning within 30 seconds, stay indoors. Wait 30 minutes after the last thunder before returning to fields.</string>
+    <string name="safety_contacts_title">Emergency Contacts</string>
+    <string name="safety_contacts_subtitle">Karnataka Disaster Management</string>
+    <string name="safety_contact_emergency_label">Emergency</string>
+    <string name="safety_contact_emergency_number">112</string>
+    <string name="safety_contact_district_label">District Control</string>
+    <string name="safety_contact_district_number">1077</string>
+    <string name="cd_call_number">Call %1$s</string>
+</resources>
